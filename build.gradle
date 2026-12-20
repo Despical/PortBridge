@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'dev.despical'
-version = '1.0.3'
+version = '1.0.4'
 
 java {
     toolchain.languageVersion = JavaLanguageVersion.of(25)
@@ -17,14 +17,14 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    compileOnly 'io.papermc.paper:paper-api:26.4.1.build.78-alpha'
     implementation 'co.aikar:acf-paper:0.5.1-SNAPSHOT'
     implementation 'org.apache.commons:commons-compress:1.28.0'
     implementation 'org.bstats:bstats-bukkit:3.2.1'
 
     testImplementation platform('org.junit:junit-bom:5.14.5')
     testImplementation 'org.junit.jupiter:junit-jupiter'
-    testImplementation 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    testImplementation 'io.papermc.paper:paper-api:26.4.1.build.78-alpha'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
