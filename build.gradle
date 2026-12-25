@@ -17,14 +17,14 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'io.papermc.paper:paper-api:26.4.1.build.78-alpha'
+    compileOnly 'io.papermc.paper:paper-api:26.4.1.build.81-alpha'
     implementation 'co.aikar:acf-paper:0.5.1-SNAPSHOT'
     implementation 'org.apache.commons:commons-compress:1.28.0'
     implementation 'org.bstats:bstats-bukkit:3.2.1'
 
     testImplementation platform('org.junit:junit-bom:5.14.5')
     testImplementation 'org.junit.jupiter:junit-jupiter'
-    testImplementation 'io.papermc.paper:paper-api:26.4.1.build.78-alpha'
+    testImplementation 'io.papermc.paper:paper-api:26.4.1.build.81-alpha'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
